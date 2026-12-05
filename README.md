@@ -1,2 +1,2 @@
 # marte
-3D Mars base that keeps its crew alive
+3D simulator of a mission on Mars: three bases, rovers and a failing radio link through a dust storm
